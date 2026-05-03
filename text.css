@@ -1,0 +1,78 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.8;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: #fdfdfd;
+    color: #222;
+}
+h1 {
+    text-align: center;
+    font-family: "Georgia", serif;
+    color: #1a1a1a;
+    border-bottom: 2px solid #333;
+    padding-bottom: 15px;
+    font-size: 2.2em;
+}
+.main-banner {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin: 20px 0;
+}
+p {
+    text-indent: 40px;
+    text-align: justify;
+    margin-bottom: 20px;
+}
+h2 {
+    font-family: "Georgia", serif;
+    background-color: #f0f0f0;
+    padding: 10px 15px;
+    border-left: 5px solid #d32f2f;
+    margin-top: 40px;
+}
+nav {
+    background: #f9f9f9;
+    padding: 20px;
+    border: 1px solid #ddd;
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+nav a {
+    text-decoration: none;
+    color: #d32f2f;
+    font-weight: bold;
+}
+nav a:hover {
+    text-decoration: underline;
+}
+.imgright {
+    float: right;
+    width: 350px;
+    margin: 0 0 20px 25px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    background: #fff;
+}
+.imgright img {
+    width: 100%;
+}
+figcaption {
+    font-size: 0.9em;
+    font-style: italic;
+    text-align: center;
+    color: #555;
+    margin-top: 8px;
+}
+table td {
+    padding: 8px;
+    border-bottom: 1px solid #eee;
+}
+hr {
+    margin-top: 50px;
+    border: 1px solid #eee;
+}
